@@ -1,1 +1,2 @@
 Nelson Swindell
+swindeln@oregonstate.edu
